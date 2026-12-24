@@ -1,0 +1,56 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+CASE 1: Laptop -> FPGA, message = Hello!
+PASS: ACK received before timeout
+PASS: ACK markers, status, sequence and CRC are correct
+PASS: Transfer active after START
+PASS: Announced message length is 6
+PASS: No payload stored before DATA
+PASS: No premature completion pulse
+PASS: ACK received before timeout
+PASS: ACK markers, status, sequence and CRC are correct
+PASS: Exactly six message bytes accepted
+PASS: Message length remains six
+PASS: Transfer inactive after completion
+PASS: Exactly one message_complete pulse
+PASS: Completion pulse returned low
+PASS: Stored byte matches Hello!
+  address=0 expected=48 actual=48
+PASS: Stored byte matches Hello!
+  address=1 expected=65 actual=65
+PASS: Stored byte matches Hello!
+  address=2 expected=6c actual=6c
+PASS: Stored byte matches Hello!
+  address=3 expected=6c actual=6c
+PASS: Stored byte matches Hello!
+  address=4 expected=6f actual=6f
+PASS: Stored byte matches Hello!
+  address=5 expected=21 actual=21
+PASS: Exactly two six-byte ACK responses
+PASS: No UART errors at laptop receiver
+PASS: No response queue overflow
+Checks: 22, Failures: 0
+CASE 1 RESULT: PASS
+$finish called at time : 44242 ns : File "C:/Users/Rida Noor/Desktop/15-11-26/15-11-26.srcs/sim_1/new/tb_case1_laptop_to_fpga.v" Line 449
+ byte matches original message
+  byte=1 expected=65 received=65
+PASS: UART readback byte matches original message
+  byte=2 expected=6c received=6c
+PASS: UART readback byte matches original message
+  byte=3 expected=6c received=6c
+PASS: UART readback byte matches original message
+  byte=4 expected=6f received=6f
+PASS: UART readback byte matches original message
+  byte=5 expected=21 received=21
+PASS: Readback CRC is correct
+Readback message: Hello!
+CRC: received=1e77 calculated=1e77
+PASS: Exactly 13 readback bytes, with no padding
+PASS: Readback did not repeat transfer completion
+PASS: Completed transfer status preserved after readback
+PASS: No UART errors at laptop receiver
+PASS: No response queue overflow
+Checks: 36, Failures: 0
+CASE 2 RESULT: PASS
+$finish called at time : 67706 ns : File "C:/Users/Rida Noor/Desktop/15-11-26/15-11-26.srcs/sim_1/new/tb_case2_fpga_To_laptop.v" Line 574
+/new/tb_case4_overflow_protection.v" Line 564

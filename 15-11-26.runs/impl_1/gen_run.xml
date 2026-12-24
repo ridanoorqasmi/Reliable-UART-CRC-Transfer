@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1795532466">
+  <File Type="BITSTR-BMM" Name="nexys_a7_top_bd.bmm"/>
+  <File Type="ROUTE-PWR" Name="nexys_a7_top_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="nexys_a7_top.tcl"/>
+  <File Type="OPT-DCP" Name="nexys_a7_top_opt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="nexys_a7_top_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="nexys_a7_top_reports.tcl"/>
+  <File Type="OPT-DRC" Name="nexys_a7_top_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="nexys_a7_top.hwdef"/>
+  <File Type="PWROPT-DCP" Name="nexys_a7_top_pwropt.dcp"/>
+  <File Type="PLACE-DCP" Name="nexys_a7_top_placed.dcp"/>
+  <File Type="PLACE-IO" Name="nexys_a7_top_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="nexys_a7_top_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="nexys_a7_top_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="nexys_a7_top_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="nexys_a7_top_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BGN" Name="nexys_a7_top.bgn"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="nexys_a7_top_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="nexys_a7_top.bin"/>
+  <File Type="PHYSOPT-DCP" Name="nexys_a7_top_physopt.dcp"/>
+  <File Type="BITSTR-MSK" Name="nexys_a7_top.msk"/>
+  <File Type="ROUTE-ERROR-DCP" Name="nexys_a7_top_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="nexys_a7_top_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="nexys_a7_top_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="nexys_a7_top_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="nexys_a7_top_drc_routed.pb"/>
+  <File Type="BITSTR-LTX" Name="nexys_a7_top.ltx"/>
+  <File Type="ROUTE-DRC-RPX" Name="nexys_a7_top_drc_routed.rpx"/>
+  <File Type="BITSTR-MMI" Name="nexys_a7_top.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="nexys_a7_top_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="nexys_a7_top_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-SYSDEF" Name="nexys_a7_top.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="nexys_a7_top_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="nexys_a7_top_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="nexys_a7_top_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="nexys_a7_top_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="nexys_a7_top_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="nexys_a7_top_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="nexys_a7_top_timing_summary_routed.rpx"/>
+  <File Type="RDI-RDI" Name="nexys_a7_top.vdi"/>
+  <File Type="ROUTE-CLK" Name="nexys_a7_top_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="nexys_a7_top_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="nexys_a7_top_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="nexys_a7_top_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="nexys_a7_top_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="nexys_a7_top_postroute_physopt_bb.dcp"/>
+  <File Type="BG-BIT" Name="nexys_a7_top.bit"/>
+  <File Type="BITSTR-RBT" Name="nexys_a7_top.rbt"/>
+  <File Type="BITSTR-NKY" Name="nexys_a7_top.nky"/>
+  <File Type="BG-DRC" Name="nexys_a7_top.drc"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/Create_transfer_controller.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/Create_transfer_controller.v"/>
+        <Attr Name="ImportTime" Val="1794151574"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/crc16.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/crc16.v"/>
+        <Attr Name="ImportTime" Val="1794133965"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/datapacketparser.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/datapacketparser.v"/>
+        <Attr Name="ImportTime" Val="1794145869"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/packet_router.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/packet_router.v"/>
+        <Attr Name="ImportTime" Val="1794461316"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/readback_sender.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/readback_sender.v"/>
+        <Attr Name="ImportTime" Val="1794460289"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/reliable_receiver.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/reliable_receiver.v"/>
+        <Attr Name="ImportTime" Val="1794717024"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/response_Sender.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/response_Sender.v"/>
+        <Attr Name="ImportTime" Val="1794461028"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/start_packet_parser.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/start_packet_parser.v"/>
+        <Attr Name="ImportTime" Val="1794141601"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uart_rx.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/uart_rx.v"/>
+        <Attr Name="ImportTime" Val="1792948407"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uart_tx.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/uart_tx.v"/>
+        <Attr Name="ImportTime" Val="1792944722"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/nexys_a7_top.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/sources_1/new/nexys_a7_top.v"/>
+        <Attr Name="ImportTime" Val="1794465821"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="nexys_a7_top"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/nexys_a7_constraints.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Reliable_Data_Transfer/Reliable_Data_Transfer.srcs/constrs_1/new/nexys_a7_constraints.xdc"/>
+        <Attr Name="ImportTime" Val="1794465983"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2018"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

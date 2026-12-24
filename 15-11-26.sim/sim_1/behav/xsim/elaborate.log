@@ -1,0 +1,22 @@
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 5d9f87aa65e243939c68596eb2d5b8cb --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_case4_overflow_protection_behav xil_defaultlib.tb_case4_overflow_protection xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.uart_rx(BAUD_RATE=10000000)
+Compiling module xil_defaultlib.packet_router(TIMEOUT_CYCLES=100...
+Compiling module xil_defaultlib.crc16
+Compiling module xil_defaultlib.start_packet_parser(TIMEOUT_CYCL...
+Compiling module xil_defaultlib.data_packet_parser(TIMEOUT_CYCLE...
+Compiling module xil_defaultlib.transfer_controller
+Compiling module xil_defaultlib.uart_tx(BAUD_RATE=10000000)
+Compiling module xil_defaultlib.readback_sender
+Compiling module xil_defaultlib.response_sender(BAUD_RATE=100000...
+Compiling module xil_defaultlib.reliable_receiver(BAUD_RATE=1000...
+Compiling module xil_defaultlib.tb_case4_overflow_protection
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_case4_overflow_protection_behav

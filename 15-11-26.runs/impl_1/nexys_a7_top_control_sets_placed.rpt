@@ -1,0 +1,122 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Tue Nov 24 20:02:52 2026
+| Host         : DESKTOP-FGBU013 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file nexys_a7_top_control_sets_placed.rpt
+| Design       : nexys_a7_top
+| Device       : xc7a100t
+-----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    54 |
+| Unused register locations in slices containing registers |    62 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      2 |            3 |
+|      4 |            1 |
+|      8 |            3 |
+|     10 |            2 |
+|    16+ |           45 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              18 |            8 |
+| No           | No                    | Yes                    |               4 |            1 |
+| No           | Yes                   | No                     |             314 |           62 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            1962 |          227 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------+---------------------------------------------------------------------------+------------------------------------------------------+------------------+----------------+
+|      Clock Signal     |                               Enable Signal                               |                   Set/Reset Signal                   | Slice Load Count | Bel Load Count |
++-----------------------+---------------------------------------------------------------------------+------------------------------------------------------+------------------+----------------+
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/queue_overflow0                             | reset_sync_2                                         |                1 |              2 |
+|  clk_100mhz_IBUF_BUFG | receiver/controller/I96                                                   | reset_sync_2                                         |                1 |              2 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/uart_transmitter/tx_i_1_n_0                 | reset_sync_2                                         |                1 |              2 |
+|  clk_100mhz_IBUF_BUFG |                                                                           | reset_btn_IBUF                                       |                1 |              4 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/state[3]_i_2_n_0                                    | receiver/router/SR[0]                                |                2 |              8 |
+|  clk_100mhz_IBUF_BUFG | receiver/uart_receiver/state_reg[3]_0[0]                                  | reset_sync_2                                         |                2 |              8 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/state[3]_i_2__0_n_0                                  | receiver/router/state_reg[3]_0[0]                    |                1 |              8 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/payload_count                                        | reset_sync_2                                         |                2 |             10 |
+|  clk_100mhz_IBUF_BUFG | receiver/write_index[4]_i_2_n_0                                           | receiver/controller/SR[0]                            |                1 |             10 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/length_reg[7]_i_1_n_0                               | reset_sync_2                                         |                1 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/router/data_byte[7]_i_1_n_0                                      | reset_sync_2                                         |                2 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/length_reg                                           | reset_sync_2                                         |                2 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/response_sequence_reg[7]_0                           | reset_sync_2                                         |                4 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/sequence_reg                                         | reset_sync_2                                         |                1 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/crc_data_in                                          | reset_sync_2                                         |                1 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/uart_transmitter/response_tx_data_reg[0][0] | reset_sync_2                                         |                3 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/received_crc[7]_i_1__0_n_0                           | reset_sync_2                                         |                1 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/received_crc[15]_i_1_n_0                             | reset_sync_2                                         |                3 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/router/start_byte[7]_i_1_n_0                                     | reset_sync_2                                         |                4 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/router/E[0]                                                      | reset_sync_2                                         |                3 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/length_reg[15]_i_1_n_0                              | reset_sync_2                                         |                2 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/uart_receiver/rx_data[7]_i_1_n_0                                 | reset_sync_2                                         |                2 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/received_crc[15]_i_1__0_n_0                         | reset_sync_2                                         |                1 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/received_crc[7]_i_1_n_0                             | reset_sync_2                                         |                1 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/controller/E[0]                                                  | reset_sync_2                                         |                2 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/readback/tx_data[7]_i_1_n_0                 | reset_sync_2                                         |                5 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/uart_transmitter/data_reg                   | reset_sync_2                                         |                3 |             16 |
+|  clk_100mhz_IBUF_BUFG | receiver/controller/write_is_final_reg[0]                                 | reset_sync_2                                         |                3 |             18 |
+|  clk_100mhz_IBUF_BUFG |                                                                           |                                                      |                8 |             18 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/readback/data_index[8]_i_1_n_0              | reset_sync_2                                         |                3 |             18 |
+|  clk_100mhz_IBUF_BUFG | receiver/message_memory_reg_192_255_0_2_i_1_n_0                           |                                                      |                3 |             24 |
+|  clk_100mhz_IBUF_BUFG | receiver/message_memory_reg_0_63_0_2_i_1_n_0                              |                                                      |                3 |             24 |
+|  clk_100mhz_IBUF_BUFG | receiver/message_memory_reg_128_191_0_2_i_1_n_0                           |                                                      |                3 |             24 |
+|  clk_100mhz_IBUF_BUFG | receiver/message_memory_reg_64_127_0_2_i_1_n_0                            |                                                      |                3 |             24 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/readback_pending0                           | reset_sync_2                                         |                3 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/message_length[15]_i_1_n_0                          | reset_sync_2                                         |                3 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/crc_data_valid_reg_n_0                               | receiver/data_parser/crc_unit/crc_out[15]_i_1__0_n_0 |                3 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/uart_transmitter/E[0]                       | reset_sync_2                                         |                4 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/total_length_reg[15]                                | reset_sync_2                                         |                4 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/readback/length_reg                         | reset_sync_2                                         |                3 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/readback/crc_reg[15]_i_1_n_0                | reset_sync_2                                         |                6 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/start_parser/crc_data_valid_reg_n_0                              | receiver/start_parser/crc_unit/crc_out[15]_i_1_n_0   |                3 |             32 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/expected_sequence_reg[0][0]                          | receiver/start_parser/expected_sequence_reg[0][0]    |                7 |             48 |
+|  clk_100mhz_IBUF_BUFG |                                                                           | receiver/start_parser/timeout_count[0]_i_1__0_n_0    |                8 |             64 |
+|  clk_100mhz_IBUF_BUFG |                                                                           | receiver/data_parser/timeout_count[0]_i_1_n_0        |                8 |             64 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/p_0_in1_out                                 |                                                      |                4 |             64 |
+|  clk_100mhz_IBUF_BUFG | receiver/router/timeout_count[31]_i_1_n_0                                 | reset_sync_2                                         |               13 |             64 |
+|  clk_100mhz_IBUF_BUFG | receiver/uart_receiver/clk_count                                          | reset_sync_2                                         |                8 |             64 |
+|  clk_100mhz_IBUF_BUFG | receiver/response_transmitter/read_ptr[1]_i_1_n_0                         | reset_sync_2                                         |                8 |             68 |
+|  clk_100mhz_IBUF_BUFG |                                                                           | reset_sync_2                                         |               46 |            186 |
+|  clk_100mhz_IBUF_BUFG | receiver/controller/write_payload_reg[0][0]                               | reset_sync_2                                         |               32 |            256 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/payload_reg__0                                       | reset_sync_2                                         |               20 |            256 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/expected_sequence_reg[0][0]                          | reset_sync_2                                         |               24 |            288 |
+|  clk_100mhz_IBUF_BUFG | receiver/data_parser/sequence_number[7]_i_1_n_0                           | reset_sync_2                                         |               28 |            288 |
++-----------------------+---------------------------------------------------------------------------+------------------------------------------------------+------------------+----------------+
+
+

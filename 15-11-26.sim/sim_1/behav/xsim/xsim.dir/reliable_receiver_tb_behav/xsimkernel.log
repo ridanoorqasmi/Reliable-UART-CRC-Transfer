@@ -1,0 +1,7 @@
+Running: xsim.dir/reliable_receiver_tb_behav/xsimk.exe -simmode gui -wdb reliable_receiver_tb_behav.wdb -simrunnum 0 -socket 57497
+Design successfully loaded
+Design Loading Memory Usage: 7968 KB (Peak: 7968 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 10308 KB (Peak: 10308 KB)
+Simulation CPU Usage: 499 ms

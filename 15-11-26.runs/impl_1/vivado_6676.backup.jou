@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Nov 24 20:01:16 2026
+# Process ID: 6676
+# Current directory: C:/Users/Rida Noor/Desktop/15-11-26/15-11-26.runs/impl_1
+# Command line: vivado.exe -log nexys_a7_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source nexys_a7_top.tcl -notrace
+# Log file: C:/Users/Rida Noor/Desktop/15-11-26/15-11-26.runs/impl_1/nexys_a7_top.vdi
+# Journal file: C:/Users/Rida Noor/Desktop/15-11-26/15-11-26.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source nexys_a7_top.tcl -notrace

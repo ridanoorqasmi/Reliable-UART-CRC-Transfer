@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Reliable_Data_Transfer.srcs/sources_1/new/crc16.v" \
+"../../../../Reliable_Data_Transfer.srcs/sim_1/new/crc16_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
